@@ -31,7 +31,7 @@ func main() {
 	flag.Parse()
 
 	if *showVersion {
-		fmt.Println("warp-relayer (scaffold) — see luxfi/warp-relayer README.md")
+		fmt.Println("warp-relayer (scaffold) — see lux.network/warp-relayer README.md")
 		return
 	}
 

@@ -6,7 +6,7 @@
 // the destination chain's warp precompile can verify.
 //
 // Status: scaffold. Real aggregation logic lands in follow-up commits;
-// it will compose against luxfi/warp's signer + signature primitives.
+// it will compose against lux.network/warp's signer + signature primitives.
 package aggregator
 
 // Aggregator collects BLS shares + aggregates.

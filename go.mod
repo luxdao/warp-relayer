@@ -1,3 +1,3 @@
-module github.com/luxfi/warp-relayer
+module lux.network/warp-relayer
 
 go 1.27.1

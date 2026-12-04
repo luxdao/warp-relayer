@@ -1,8 +1,8 @@
 <p align="center"><img src=".github/hero.svg" alt="warp-relayer" width="880"></p>
 
-# luxfi/warp-relayer
+# lux.network/warp-relayer
 
-[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/warp-relayer&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=github.com/luxfi/warp-relayer&ref=main&action=edit)
+[![Open in Hanzo](https://hanzo.app/badges/open-in-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/warp-relayer&ref=main&action=open) [![Edit with Hanzo](https://hanzo.app/badges/edit-with-hanzo.svg)](https://hanzo.app/dev/open?repo=lux.network/warp-relayer&ref=main&action=edit)
 
 Lux-native warp message relayer for cross-chain asset teleport between
 Lux-derived L1s.
@@ -36,7 +36,7 @@ the bytes to chain B.
 - **Not a fork of ava-labs/awm-relayer.** That implementation is under
   the ava Ecosystem License v1.1 which restricts use to the Avalanche
   Public Blockchain platform — incompatible with Lux-derived L1s.
-  `luxfi/warp-relayer` is clean-room, Lux Ecosystem License v1.2.
+  `lux.network/warp-relayer` is clean-room, Lux Ecosystem License v1.2.
 
 ## Trust model
 
@@ -78,7 +78,7 @@ behind a JWT-gated API.
 | `relayer/aggregator`       | BLS share collection + aggregation                   |
 | `relayer/broadcaster`      | Destination L1 tx builder + submitter                |
 
-Wire format + signature scheme defined in `luxfi/warp` (this repo
+Wire format + signature scheme defined in `lux.network/warp` (this repo
 imports it; this repo does not redefine).
 
 ## License

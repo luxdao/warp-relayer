@@ -2,7 +2,7 @@
 // Copyright (c) 2020-2025 Lux Industries Inc.
 
 // Package config holds the per-source + per-destination configuration
-// schema for warp-relayer. Wire format follows luxfi/warp (this package
+// schema for warp-relayer. Wire format follows lux.network/warp (this package
 // describes how to drive it, not how it works on the wire).
 //
 // Status: scaffold. Field set will fill in as the first consumer
